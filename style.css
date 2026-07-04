@@ -13,16 +13,16 @@
 
 
 body{
-
+    max-height: 180px;
     direction:rtl;
     font-family:vazir;
-    background:#fff;
+    background:#ffffff;
     color:#1d2433;
 
 }
 
 .why-us{
-    
+    min-height: 180px;
     width:90%;
     max-width:1400px;
     margin-left: 80px;
@@ -35,28 +35,13 @@ body{
     display:flex;
     justify-content:center;
     align-items:center;
-    gap:18px;
-    margin-bottom:10px;
+    gap:15px;
 
 }
 
-.title span{
 
-    width:24px;
-    height:3px;
-    background:#ff6a00;
-    border-radius:20px;
 
-}
 
-.subtitle{
-
-    text-align:center;
-    color:#707070;
-    font-size:15px;
-    margin-bottom:50px;
-
-}
 
 .features{
 
@@ -91,8 +76,8 @@ body{
 
 .icon{
 
-    width:65px;
-    height:65px;
+    width:50px;
+    height:50px;
 
     border-radius:50%;
 
@@ -112,14 +97,14 @@ body{
 
 .icon i{
 
-    font-size:32px;
+    font-size:25px;
     color:#ff6a00;
 
 }
 
 .item h3{
 
-    font-size:25px;
+    font-size:18px;
     margin-bottom:18px;
 
     color:#1e2b45;
@@ -180,3 +165,4 @@ font-size:25px;
 
 }
 
+}
